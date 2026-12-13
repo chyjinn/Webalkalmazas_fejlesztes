@@ -1,5 +1,7 @@
 # W04 – Két megbeszélés összehasonlítása
 
+Leadás (telepítés, API, tesztek, verziók): a tár gyökerében a `README.md`.
+
 **Tantárgy:** Webalkalmazás-fejlesztés · **Feladat:** W04  
 **Nehézség:** közepes · **Kliens:** MeetingNotes HTML5 (új API végpont nélkül)
 
